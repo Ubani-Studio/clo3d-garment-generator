@@ -1,0 +1,22 @@
+# Never commit garments, assets, or outputs. Works stay private.
+*.zprj
+*.zpac
+*.zfab
+*.png
+*.jpg
+*.fbx
+*.glb
+*.gltf
+*.obj
+output*/
+exports/
+Exports/
+
+# Local, private variants of the script (keep your real asset paths out of git)
+local_*.py
+*_private.py
+
+# Python
+__pycache__/
+*.pyc
+.venv/

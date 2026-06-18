@@ -1,0 +1,22 @@
+{
+  "output": "C:\\path\\to\\output_folder",
+  "simulate_steps": 80,
+  "library": {
+    "blocks": {
+      "skirt": "C:\\path\\to\\skirt.zprj"
+    },
+    "fabrics": {
+      "leather": "C:\\path\\to\\leather.zfab"
+    },
+    "colors": {
+      "black": [0.03, 0.03, 0.03],
+      "oxblood": [0.18, 0.02, 0.04],
+      "navy": [0.02, 0.03, 0.10]
+    }
+  },
+  "garments": [
+    { "name": "skirt_black",   "block": "skirt", "fabric": "leather", "color": "black" },
+    { "name": "skirt_oxblood", "block": "skirt", "fabric": "leather", "color": "oxblood" },
+    { "name": "skirt_navy",    "block": "skirt", "fabric": "leather", "color": "navy" }
+  ]
+}
